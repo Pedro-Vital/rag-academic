@@ -1,0 +1,27 @@
+[project]
+name = "rag-academic"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "arxiv>=3.0.0",
+    "chromadb>=1.5.6",
+    "ddgs>=9.14.0",
+    "faiss-cpu>=1.13.2",
+    "langchain>=1.2.13",
+    "langchain-community>=0.4.1",
+    "langchain-core>=1.2.23",
+    "langchain-groq>=1.1.2",
+    "langchain-huggingface>=1.2.1",
+    "langchain-openai>=1.2.1",
+    "langchain-text-splitters>=1.1.1",
+    "langgraph-cli[inmem]>=0.4.23",
+    "pandas>=2.3.3",
+    "pymupdf>=1.27.2.2",
+    "pypdf>=6.9.2",
+    "rank-bm25>=0.2.2",
+    "sentence-transformers>=5.3.0",
+    "tqdm>=4.67.3",
+    "wikipedia>=1.4.0",
+]
